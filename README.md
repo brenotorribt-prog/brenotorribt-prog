@@ -2,7 +2,7 @@
 
 # Breno Torri
 
-**Full-Stack Developer — Web**
+**Desenvolvedor Full Stack | React · Next.js · React Native · TypeScript**
 
 Construo aplicações web completas — do zero à produção.
 Arquiteto sistemas, integro banco de dados e autenticação, e uso IA como ferramenta estratégica de desenvolvimento.
@@ -85,7 +85,6 @@ Antes de migrar o foco para web, desenvolvi aplicativos mobile completos com Rea
 
 ## Atualmente Aprendendo
 
-- Cursando Engenharia de Software
 - Aprofundamento em **Flutter** — próximo passo para expandir a atuação além do web
 - Aprimorando inglês
 - Estudando modelos de negócios e empreendedorismo
