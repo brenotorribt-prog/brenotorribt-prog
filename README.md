@@ -22,7 +22,7 @@ Projeto sistemas completos — modelagem de banco, autenticação, regras de neg
 
 Uso inteligência artificial como parte do meu fluxo de trabalho — não como atalho, mas como amplificador de capacidade. Isso me permite entregar soluções completas e funcionais com velocidade e qualidade.
 
-Venho de uma base em desenvolvimento mobile (React Native/Expo) e estou expandindo agora para **Flutter**, unindo essa experiência prévia a um foco full-stack em produtos web robustos.
+Também desenvolvo apps mobile com **React Native** e **Expo**, então entrego o mesmo produto na web e no celular.
 
 ---
 
@@ -34,6 +34,11 @@ Venho de uma base em desenvolvimento mobile (React Native/Expo) e estou expandin
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev)
 [![styled-components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)](https://styled-components.com)
 [![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)](https://web.dev/progressive-web-apps/)
+
+**Mobile**
+
+[![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactnative.dev)
+[![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev)
 
 **Linguagens**
 
@@ -79,13 +84,12 @@ Controle de papéis (RBAC) com validação em múltiplas camadas, máquina de es
 
 ## Também desenvolvi
 
-Antes de migrar o foco para web, desenvolvi aplicativos mobile completos com React Native/Expo — incluindo um app de controle financeiro pessoal (Firebase Auth, SQLite, sincronização com Firestore) e uma plataforma de geolocalização e matching entre profissionais e clientes (Firebase, Zustand). Essa base mobile agora está sendo redirecionada para **Flutter**.
+No mobile, desenvolvi aplicativos completos com React Native/Expo, incluindo um app de controle financeiro pessoal (Firebase Auth, SQLite, sincronização com Firestore) e uma plataforma de geolocalização e matching entre profissionais e clientes (Firebase, Zustand).
 
 ---
 
 ## Atualmente Aprendendo
 
-- Aprofundamento em **Flutter** — próximo passo para expandir a atuação além do web
 - Aprimorando inglês
 - Estudando modelos de negócios e empreendedorismo
 
